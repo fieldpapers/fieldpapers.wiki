@@ -1,4 +1,4 @@
-# Community and Roadmap Discussion
+# Community and Roadmap Discussion - 6/22/15
 
 Discussion via [gitter/fieldpapers/fieldpapers](https://gitter.im/fieldpapers/fieldpapers), to be followed up offline by email / [issues](https://github.com/fieldpapers/fieldpapers/issues/new) / wiki entries.
 
